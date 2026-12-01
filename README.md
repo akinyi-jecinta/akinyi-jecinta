@@ -7,7 +7,7 @@
 
 *"Code. Secure. Innovate."*
 
-(![Profile Views](https://github-badge-generator-psi.vercel.app/api/badge/jayjay2-dotcom)
+![Profile Views](https://github-badge-generator-psi.vercel.app/api/badge/jayjay2-dotcom)
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=550&lines=Welcome+to+Shadow's+Digital+World;Cybersecurity+Enthusiast;Aspiring+Full-Stack+Developer;Always+Learning%2C+Always+Building)
 
 </div>
